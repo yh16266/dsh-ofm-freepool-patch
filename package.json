@@ -1,0 +1,57 @@
+{
+  "name": "dsh-ofm-freepool-patch",
+  "version": "0.2.0",
+  "description": "Keeps the free-pool fixes applied to the installed dsh-our-free-model package: clears the stale flag on successful passive turns, makes the reprobe button cover the whole free pool, temporarily marks failed channel models (e.g. EAC) unavailable so they are hidden until they recover, and re-applies after an upgrade overwrites its sources.",
+  "author": "yh16266",
+  "homepage": "https://github.com/yh16266/dsh-ofm-freepool-patch#readme",
+  "bugs": {
+    "url": "https://github.com/yh16266/dsh-ofm-freepool-patch/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yh16266/dsh-ofm-freepool-patch.git"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "patches.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "our-free-model",
+    "free-pool",
+    "patch",
+    "deepseek-harness"
+  ],
+  "license": "MIT",
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

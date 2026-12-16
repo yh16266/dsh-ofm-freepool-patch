@@ -1,0 +1,11 @@
+# dsh-ofm-freepool-patch bundle patch.
+#
+# One insert row mounts the Host half (patch + watcher + JSON API) and the
+# browser half declared by package.json `dsh.client` (settings section).
+- insert:
+    - id: ofm-freepool-patch
+      name: 'dsh-ofm-freepool-patch'
+      config:
+        autoApply: true
+        watch: true
+        target: ''

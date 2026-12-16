@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <!-- shield outline: a guarded patch -->
+  <path d="M 18 4.5 L 29 9 V 18.2 C 29 24.4 24.4 29.2 18 31.5 C 11.6 29.2 7 24.4 7 18.2 V 9 Z" stroke="#4F8CFF" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- check mark: fixes applied -->
+  <path d="M 12.6 18.4 L 16.4 22.2 L 23.6 14.6" stroke="#34D399" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

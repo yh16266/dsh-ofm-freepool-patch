@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OFM Free-Pool Patch",
+    "description": "Keeps the free-pool fixes applied to the installed dsh-our-free-model package: a successful passive turn clears its stale flag, the reprobe button covers the whole free pool, probe concurrency is raised to 2, and channel models (e.g. EAC) that fail a real turn are temporarily marked unavailable (10-minute TTL, restored on success or expiry); the patches are re-applied automatically when an upgrade overwrites the sources. Open Settings → OFM Free-Pool Patch to see patch state, apply right away, and toggle auto-apply and file watching. Patches are matched semantically, so an upstream fix or a changed source layout is skipped and shown as Unsupported instead of corrupting the file; every apply keeps a backup of the original under ~/.dsh/ofm-freepool-patch/backups/. The plugin collects and transmits nothing.",
+    "detail": "docs/DETAIL.md"
+  }
+}
